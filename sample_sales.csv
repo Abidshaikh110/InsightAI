@@ -1,0 +1,11 @@
+date,region,product,units,revenue
+2026-01-03,North,Notebook,12,60.00
+2026-01-04,South,Pen,30,45.00
+2026-01-05,East,Notebook,8,40.00
+2026-01-06,West,Marker,10,25.00
+2026-01-07,North,Pen,20,30.00
+2026-01-08,South,Marker,16,40.00
+2026-01-09,East,Pen,24,36.00
+2026-01-10,West,Notebook,15,75.00
+2026-01-11,North,Marker,18,45.00
+2026-01-12,South,Notebook,10,50.00
